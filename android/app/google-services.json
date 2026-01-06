@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "284170511734",
+    "project_id": "calorie-counter-app-31ada",
+    "storage_bucket": "calorie-counter-app-31ada.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:284170511734:android:849f5f4fb1100ead0e8657",
+        "android_client_info": {
+          "package_name": "com.example.zakaria_final_exam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsoI074u7CGDNXqAGSz4cOaIRThha3KJ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
